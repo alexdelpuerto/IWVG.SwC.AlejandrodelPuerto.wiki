@@ -6,4 +6,4 @@ Para sumar dos puntos hay que sumar la coordenada "x" del punto1 con la "x" del 
 
 El resultado será devuelto como un nuevo Punto.
 
-Añadir el método de test
+Añadir el método de test.
